@@ -21,13 +21,17 @@ Then open http://localhost:8000 in the browser.
 ## Media credits
 | File | Credit |
 |------|--------|
-| images/gym-floor.jpg | Photo by [name] on [site] - [link] |
-| images/group-class.jpg | Photo by [name] on [site] - [link] |
+| images/gym-floor.jpg | Photo by [Aalo Lens] - [https://unsplash.com/photos/modern-gym-with-treadmills-and-large-windows-uYnHRrm63uo
+] |
+| images/group-class.jpg | Photo by [
+Pavel Danilyuk
+] - [https://www.pexels.com/photo/group-of-people-stretching-in-yoga-studio-6339346/
+] |
 | images/divider.png | Made by me in Paint |
-| media/workout.mp4 | Video by [name] on Pexels - [link] |
-| media/welcome.mp3 | My own recording |
-| task-5/hall.jpg | Photo by [name] on [site] - [link] |
-| Map on schedule.html | © OpenStreetMap contributors |
+| media/workout.mp4 | Video by [cottonbro studio] on Pexels - [https://www.pexels.com/video/a-woman-doing-push-ups-on-a-boxing-ring-4754030/] |
+
+| task-5/hall.jpg | Photo by [skills media] - [https://www.pexels.com/photo/empty-conference-room-16859956/] |
+
 
 ## Hardest problem I solved
 My images were way too big. When I first added my gym photo, it covered the whole screen and I could only see the ceiling. I thought my image was wrong, but the real problem was that without CSS the browser shows photos at their real size, which was thousands of pixels wide. I couldn't use CSS, so I learned that `width` is an HTML attribute and used it to make the images smaller. I also learned that the alt text must match what's really in the photo, because my first alt text described dumbbells but the photo showed treadmills.
