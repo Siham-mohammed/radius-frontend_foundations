@@ -21,13 +21,118 @@
 
   <main>
     <h1>Become a Member</h1>
-    <p>Fill in the form below to join Get Fit. You can pay at reception on your first visit.</p>
+    <p>Fill in the form below to join Get Fit. You can pay at reception on your first visit. Fields marked with * are required.</p>
 
     <h2>Registration form</h2>
-    <p>The registration form will be added here soon.</p>
+    <form action="/submit" method="post">
+
+      <!-- Group 1: information about the person -->
+      <fieldset>
+        <legend>Personal details</legend>
+
+        <p>
+          <label for="fullname">Full name *</label><br>
+          <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="60" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="email">Email *</label><br>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </p>
+
+        <p>
+          <label for="phone">Phone number</label><br>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </p>
+
+        <p>
+          <label for="birthdate">Date of birth * (you must be at least 16)</label><br>
+          <input type="date" id="birthdate" name="birthdate" required min="1940-01-01" max="2010-12-31">
+        </p>
+      </fieldset>
+
+      <!-- Group 2: login details for the member account -->
+      <fieldset>
+        <legend>Account details</legend>
+
+        <p>
+          <label for="username">Username * (4 to 16 letters or numbers)</label><br>
+          <input type="text" id="username" name="username" required pattern="[A-Za-z0-9]{4,16}" title="Username must be 4 to 16 letters or numbers, with no spaces or symbols" autocomplete="username">
+        </p>
+
+        <p>
+          <label for="password">Password * (at least 8 characters)</label><br>
+          <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password">
+        </p>
+      </fieldset>
+
+      <!-- Group 3: membership and training choices -->
+      <fieldset>
+        <legend>Membership and training</legend>
+
+        <p>
+          <label for="plan">Membership plan *</label><br>
+          <select id="plan" name="plan" required>
+            <option value="">-- Choose a plan --</option>
+            <option value="monthly">Monthly - ETB 2,500</option>
+            <option value="three-months">Three months - ETB 6,500</option>
+            <option value="six-months">Six months - ETB 12,000</option>
+            <option value="student">Student monthly - ETB 1,800</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="days">How many days a week will you train? *</label><br>
+          <input type="number" id="days" name="days" required min="1" max="7" value="3">
+        </p>
+
+        <fieldset>
+          <legend>Preferred training time *</legend>
+          <input type="radio" id="time-morning" name="training_time" value="morning" required>
+          <label for="time-morning">Morning (05:30 - 12:00)</label><br>
+          <input type="radio" id="time-afternoon" name="training_time" value="afternoon">
+          <label for="time-afternoon">Afternoon (12:00 - 17:00)</label><br>
+          <input type="radio" id="time-evening" name="training_time" value="evening">
+          <label for="time-evening">Evening (17:00 - 22:00)</label>
+        </fieldset>
+
+        <p>
+          <label for="goals">Your fitness goals or any injuries we should know about</label><br>
+          <textarea id="goals" name="goals" rows="4" cols="40" maxlength="300"></textarea>
+        </p>
+      </fieldset>
+
+      <!-- Group 4: agreements -->
+      <fieldset>
+        <legend>Agreements</legend>
+
+        <p>
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">Send me the weekly Get Fit newsletter</label>
+        </p>
+
+        <p>
+          <input type="checkbox" id="rules" name="rules" value="agreed" required>
+          <label for="rules">I agree to follow the gym rules and safety guidelines *</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Register</button>
+        <button type="reset">Clear form</button>
+      </p>
+    </form>
+
+    <h2>Search our classes</h2>
+    <form action="schedule.html" method="get">
+      <label for="search-class">Class name</label>
+      <input type="text" id="search-class" name="class">
+      <button type="submit">Search</button>
+    </form>
   </main>
 
   <footer>
-    <p>&copy; 2026 Get Fit Gym. </p>
+    <p>&copy; 2026 Get Fit Gym. This is a made-up gym for my Radius Training Center project.</p>
+  </footer>
 </body>
 </html>
